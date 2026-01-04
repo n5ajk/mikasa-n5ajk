@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Mikasa | n5ajk Anime</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Splash -->
+<div id="splash">
+  <img src="splash.jpg">
+  <h1>n5ajk anime</h1>
+  <button onclick="startSite()">▶ Play</button>
+</div>
+
+<!-- Instagram Button -->
+<a href="https://www.instagram.com/n5ajk" target="_blank" class="insta-btn">Instagram</a>
+
+<!-- Background Video -->
+<video id="bgVideo" loop>
+  <source src="bg.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- Chat Panel -->
+<div class="chat-panel hidden">
+
+  <div class="chat-header">
+    <img src="mikasa.png" class="avatar">
+    <div>
+      <h2>Mikasa</h2>
+      <span>n5ajk Anime</span>
+    </div>
+  </div>
+
+  <div class="chat-messages" id="messages">
+    <div class="bot">
+      <b>أنا Mikasa</b><br>
+      اسألني أي شيء عن عالم الأنمي 🎌<br><br>
+      <i>I’m Mikasa<br>
+      Ask me anything about the anime world 🎌</i>
+    </div>
+  </div>
+
+  <div class="chat-input">
+    <input id="userInput" placeholder="اكتب سؤالك هنا...">
+    <button onclick="sendMessage()">➤</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
